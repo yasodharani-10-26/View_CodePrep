@@ -1,0 +1,12 @@
+services:
+  codeprep:
+    build: .
+    container_name: vignan-codeprep
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - VCP_ADMIN_PASSWORD=ChangeMe@123   # used only the first time the database is created
+    pids_limit: 4096
+    restart: unless-stopped

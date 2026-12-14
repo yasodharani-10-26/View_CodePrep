@@ -1,0 +1,14 @@
+# Copy to /etc/systemd/system/codeprep.service, edit the path, then:
+#   sudo systemctl daemon-reload && sudo systemctl enable --now codeprep
+[Unit]
+Description=VIEW CodePrep coding practice and exam platform
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/codeprep
+ExecStart=/usr/bin/python3 /opt/codeprep/server.py --port 8080
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target

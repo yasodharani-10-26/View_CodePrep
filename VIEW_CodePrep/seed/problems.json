@@ -1,0 +1,2404 @@
+[
+ {
+  "title": "Sum of digits",
+  "topic": "Math",
+  "difficulty": "Easy",
+  "statement": "Given a non-negative integer N, print the sum of its digits.",
+  "input_format": "A single integer N.",
+  "output_format": "Print the sum of the digits of N.",
+  "constraints": "0 <= N <= 10^18",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "12345",
+    "o": "15",
+    "s": 1
+   },
+   {
+    "i": "9",
+    "o": "9",
+    "s": 1
+   },
+   {
+    "i": "0",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "1000000000000000000",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "368340550049951257",
+    "o": "76",
+    "s": 0
+   },
+   {
+    "i": "515",
+    "o": "11",
+    "s": 0
+   },
+   {
+    "i": "999999999999999999",
+    "o": "162",
+    "s": 0
+   },
+   {
+    "i": "8686960",
+    "o": "43",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Reverse a number",
+  "topic": "Math",
+  "difficulty": "Easy",
+  "statement": "Given a positive integer N, print the number obtained by reversing its digits. Leading zeros in the result must be removed.",
+  "input_format": "A single integer N.",
+  "output_format": "Print the reversed number.",
+  "constraints": "1 <= N <= 10^9",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "1234",
+    "o": "4321",
+    "s": 1
+   },
+   {
+    "i": "1200",
+    "o": "21",
+    "s": 1
+   },
+   {
+    "i": "1",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "10",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "1000000000",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "695923749",
+    "o": "947329596",
+    "s": 0
+   },
+   {
+    "i": "907",
+    "o": "709",
+    "s": 0
+   },
+   {
+    "i": "1781",
+    "o": "1871",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Palindrome check",
+  "topic": "Strings",
+  "difficulty": "Easy",
+  "statement": "Given a string S of lowercase letters, print YES if it reads the same forwards and backwards, otherwise print NO.",
+  "input_format": "A single string S.",
+  "output_format": "YES or NO.",
+  "constraints": "1 <= |S| <= 1000",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "madam",
+    "o": "YES",
+    "s": 1
+   },
+   {
+    "i": "infosys",
+    "o": "NO",
+    "s": 1
+   },
+   {
+    "i": "a",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "ab",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "abba",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "abcba",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "abcdba",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "abbbaaaab",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "racecar",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "o": "YES",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Count vowels",
+  "topic": "Strings",
+  "difficulty": "Easy",
+  "statement": "Given a line of text, count how many vowels (a, e, i, o, u, in upper or lower case) it contains.",
+  "input_format": "A single line of text (may contain spaces).",
+  "output_format": "Print the number of vowels.",
+  "constraints": "1 <= length <= 1000",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "Infosys Systems Engineer",
+    "o": "7",
+    "s": 1
+   },
+   {
+    "i": "rhythm",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "AEIOU aeiou",
+    "o": "10",
+    "s": 0
+   },
+   {
+    "i": "xyz",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "a",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "The quick brown fox jumps over the lazy dog",
+    "o": "11",
+    "s": 0
+   },
+   {
+    "i": "Programming In Python",
+    "o": "5",
+    "s": 0
+   },
+   {
+    "i": "bcdfg hjkl mnp",
+    "o": "0",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Second largest element",
+  "topic": "Arrays",
+  "difficulty": "Easy",
+  "statement": "Given an array of N integers, print the second largest DISTINCT value. If it does not exist, print -1.",
+  "input_format": "First line: N. Second line: N space-separated integers.",
+  "output_format": "Print the second largest distinct value, or -1.",
+  "constraints": "1 <= N <= 10^5, -10^9 <= A[i] <= 10^9",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "5\n12 35 1 10 34",
+    "o": "34",
+    "s": 1
+   },
+   {
+    "i": "3\n10 10 10",
+    "o": "-1",
+    "s": 1
+   },
+   {
+    "i": "1\n7",
+    "o": "-1",
+    "s": 0
+   },
+   {
+    "i": "2\n5 5",
+    "o": "-1",
+    "s": 0
+   },
+   {
+    "i": "2\n-3 -1",
+    "o": "-3",
+    "s": 0
+   },
+   {
+    "i": "8\n-38 7 -49 37 12 36 -10 -24",
+    "o": "36",
+    "s": 0
+   },
+   {
+    "i": "10\n4 3 3 3 4 5 1 3 1 5",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "6\n9 9 8 8 7 7",
+    "o": "8",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Prime number check",
+  "topic": "Math",
+  "difficulty": "Easy",
+  "statement": "Given an integer N, print PRIME if it is a prime number, otherwise print NOT PRIME.",
+  "input_format": "A single integer N.",
+  "output_format": "PRIME or NOT PRIME.",
+  "constraints": "1 <= N <= 10^9",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "7",
+    "o": "PRIME",
+    "s": 1
+   },
+   {
+    "i": "1",
+    "o": "NOT PRIME",
+    "s": 1
+   },
+   {
+    "i": "2",
+    "o": "PRIME",
+    "s": 0
+   },
+   {
+    "i": "4",
+    "o": "NOT PRIME",
+    "s": 0
+   },
+   {
+    "i": "999999937",
+    "o": "PRIME",
+    "s": 0
+   },
+   {
+    "i": "1000000000",
+    "o": "NOT PRIME",
+    "s": 0
+   },
+   {
+    "i": "97",
+    "o": "PRIME",
+    "s": 0
+   },
+   {
+    "i": "91",
+    "o": "NOT PRIME",
+    "s": 0
+   },
+   {
+    "i": "561",
+    "o": "NOT PRIME",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "N-th Fibonacci number",
+  "topic": "Math",
+  "difficulty": "Easy",
+  "statement": "F(0) = 0, F(1) = 1 and F(n) = F(n-1) + F(n-2). Given N, print F(N) modulo 1000000007.",
+  "input_format": "A single integer N.",
+  "output_format": "Print F(N) mod 1000000007.",
+  "constraints": "0 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "10",
+    "o": "55",
+    "s": 1
+   },
+   {
+    "i": "0",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "1",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "2",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "50",
+    "o": "586268941",
+    "s": 0
+   },
+   {
+    "i": "100",
+    "o": "687995182",
+    "s": 0
+   },
+   {
+    "i": "1000",
+    "o": "517691607",
+    "s": 0
+   },
+   {
+    "i": "100000",
+    "o": "911435502",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Armstrong number",
+  "topic": "Math",
+  "difficulty": "Easy",
+  "statement": "A number is an Armstrong number if the sum of its digits, each raised to the power of the number of digits, equals the number itself (e.g., 153 = 1^3 + 5^3 + 3^3). Print YES or NO.",
+  "input_format": "A single integer N.",
+  "output_format": "YES or NO.",
+  "constraints": "1 <= N <= 10^9",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "153",
+    "o": "YES",
+    "s": 1
+   },
+   {
+    "i": "123",
+    "o": "NO",
+    "s": 1
+   },
+   {
+    "i": "1",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "9474",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "9475",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "370",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "407",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "100",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "548834",
+    "o": "YES",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "GCD and LCM",
+  "topic": "Math",
+  "difficulty": "Easy",
+  "statement": "Given two positive integers A and B, print their GCD and LCM separated by a space.",
+  "input_format": "Two integers A and B on one line.",
+  "output_format": "GCD and LCM separated by a space.",
+  "constraints": "1 <= A, B <= 10^6",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "12 18",
+    "o": "6 36",
+    "s": 1
+   },
+   {
+    "i": "7 13",
+    "o": "1 91",
+    "s": 1
+   },
+   {
+    "i": "1 1",
+    "o": "1 1",
+    "s": 0
+   },
+   {
+    "i": "1000000 999999",
+    "o": "1 999999000000",
+    "s": 0
+   },
+   {
+    "i": "36 48",
+    "o": "12 144",
+    "s": 0
+   },
+   {
+    "i": "564202 306312",
+    "o": "2 86410921512",
+    "s": 0
+   },
+   {
+    "i": "17 17",
+    "o": "17 17",
+    "s": 0
+   },
+   {
+    "i": "100 25",
+    "o": "25 100",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Find the missing number",
+  "topic": "Arrays",
+  "difficulty": "Easy",
+  "statement": "An array contains N-1 distinct numbers taken from 1 to N. Exactly one number is missing. Find it.",
+  "input_format": "First line: N. Second line: N-1 space-separated integers.",
+  "output_format": "Print the missing number.",
+  "constraints": "2 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "5\n1 2 4 5",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "2\n2",
+    "o": "1",
+    "s": 1
+   },
+   {
+    "i": "3\n3 1",
+    "o": "2",
+    "s": 0
+   },
+   {
+    "i": "10\n5 1 7 6 3 9 2 4 8",
+    "o": "10",
+    "s": 0
+   },
+   {
+    "i": "50\n39 37 33 8 29 34 40 48 27 35 17 28 38 32 45 41 2 15 25 5 50 36 23 44 22 4 30 20 14 16 31 49 47 24 11 12 42 43 13 9 19 7 6 3 10 18 46 21 1",
+    "o": "26",
+    "s": 0
+   },
+   {
+    "i": "200\n69 3 9 39 169 154 119 135 127 94 52 67 179 126 121 132 129 113 144 171 198 75 83 194 26 114 133 189 117 47 110 124 17 200 184 96 25 50 107 38 172 4 24 1 160 150 141 22 51 64 31 12 195 167 93 40 2 82 192 35 58 123 34 131 188 153 108 41 148 80 162 101 105 20 173 128 176 49 182 14 163 115 10 7 134 45 84 46 100 159 111 66 61 42 89 197 140 130 16 151 60 74 81 193 142 77 187 27 56 98 44 59 78 30 180 71 190 5 196 23 6 70 156 104 164 62 199 168 68 28 191 18 21 158 120 185 79 166 146 92 137 136 165 149 91 112 72 87 32 65 116 19 175 54 147 138 155 29 8 90 145 85 88 186 15 157 106 181 177 11 36 161 143 97 33 125 183 95 55 63 48 57 37 170 118 43 178 86 99 102 13 103 139 174 122 109 53 152 73",
+    "o": "76",
+    "s": 0
+   },
+   {
+    "i": "1000\n109 702 62 779 366 741 823 191 663 647 1000 520 323 285 604 859 66 300 956 324 166 269 264 65 15 423 889 921 928 797 265 426 16 59 99 242 24 319 126 97 704 576 592 880 360 981 800 468 623 642 672 733 631 39 415 325 624 222 610 475 438 694 901 123 960 385 883 515 699 259 400 983 838 996 60 755 734 449 938 25 290 713 340 298 746 789 821 962 306 788 428 328 601 21 557 352 204 959 58 740 116 167 635 913 122 947 129 537 364 613 665 673 311 30 436 594 130 927 427 395 388 247 971 433 680 226 795 894 189 906 887 679 736 556 999 570 408 263 807 152 235 964 17 987 867 492 429 272 955 142 643 609 92 185 568 895 667 528 841 273 350 650 534 774 762 327 902 675 12 644 250 483 926 229 697 522 155 765 410 726 370 811 240 577 284 353 207 935 369 472 654 470 563 487 691 596 321 194 163 645 422 158 498 6 892 893 721 420 845 656 178 87 308 383 561 750 842 851 949 759 104 19 548 224 714 598 316 588 46 404 391 553 530 661 869 162 825 108 88 146 752 930 343 562 979 963 43 608 876 196 899 301 304 856 294 367 138 399 195 646 10 622 890 493 434 934 552 175 768 31 847 852 554 149 168 870 120 529 685 660 3 813 984 378 888 223 546 799 615 626 256 884 990 336 798 110 75 392 270 633 310 738 121 358 862 512 124 865 533 254 812 953 908 355 85 71 90 508 804 784 766 233 173 334 444 989 817 341 332 507 414 988 182 203 476 227 826 982 421 606 703 219 159 454 582 131 443 276 338 698 329 274 457 271 727 560 850 653 241 974 147 903 127 831 302 590 471 412 411 23 564 339 662 346 98 683 786 531 216 886 362 918 998 632 179 11 275 574 260 134 344 885 969 489 496 348 13 792 932 939 277 707 997 739 809 723 857 380 81 571 803 769 832 711 160 629 875 666 213 782 318 915 854 536 891 137 111 29 279 431 772 993 565 527 238 484 351 815 357 835 737 863 502 599 258 38 503 575 948 494 376 261 479 205 717 282 526 617 313 225 56 954 67 523 307 767 93 874 677 558 944 349 820 187 80 180 970 394 708 221 725 583 248 597 441 709 218 572 743 923 368 252 70 288 595 432 440 785 188 335 202 649 317 373 278 961 78 312 816 620 79 375 74 68 822 419 543 652 295 32 701 758 445 18 144 406 154 628 848 72 589 535 356 184 718 236 579 96 689 28 386 463 840 490 791 330 320 509 281 976 474 114 524 952 513 48 818 458 384 210 544 728 936 745 262 907 243 4 833 49 668 636 491 359 418 793 132 169 389 451 84 931 587 47 514 641 715 103 836 688 900 619 255 764 192 82 637 416 371 403 237 567 910 763 658 729 593 602 671 801 518 417 407 692 101 828 41 183 437 506 657 354 958 967 89 105 455 670 495 521 968 545 940 333 326 744 148 447 547 5 246 268 781 140 787 251 722 540 488 794 511 730 860 742 542 735 305 973 630 914 655 442 566 951 616 452 991 681 51 783 861 20 42 748 22 36 853 760 920 808 199 296 605 837 879 469 773 648 164 69 14 54 500 478 464 614 409 922 985 37 882 618 172 627 919 868 846 165 337 125 206 937 448 161 517 345 453 128 95 584 372 377 245 197 249 382 9 257 112 198 477 676 634 151 916 287 805 497 700 430 86 63 190 881 267 839 331 44 118 780 208 573 814 461 830 107 413 2 485 950 621 696 898 322 253 135 716 459 849 466 754 303 682 549 217 994 390 467 519 505 115 141 171 827 819 871 724 424 541 499 591 439 209 266 986 510 578 465 992 858 929 53 482 905 396 980 314 651 538 775 181 363 757 230 659 802 133 150 139 61 638 756 393 91 446 365 460 119 924 965 211 877 106 966 143 401 113 586 693 844 747 695 943 52 933 912 244 200 212 214 904 361 550 864 34 559 170 896 603 83 45 525 402 945 1 753 770 283 397 450 286 232 669 480 76 720 425 33 731 473 516 381 481 186 77 824 600 897 73 157 40 174 234 532 946 710 690 705 873 581 291 664 117 612 751 435 551 977 686 299 462 975 201 580 297 239 957 569 387 806 777 57 555 761 917 732 972 843 611 978 909 639 942 50 136 289 231 771 539 309 347 810 684 674 872 27 193 405 94 712 7 55 678 911 215 790 156 26 640 292 293 398 585 778 941 456 315 687 100 866 501 625 706 379 102 35 829 749 8 878 834 64 342 220 796 177 374 486 719 280 228 504 776 607 855 153 995 145 925",
+    "o": "176",
+    "s": 0
+   },
+   {
+    "i": "7\n3 4 2 7 6 1",
+    "o": "5",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Rotate array right by K",
+  "topic": "Arrays",
+  "difficulty": "Easy",
+  "statement": "Rotate an array of N integers to the right by K positions and print the result.",
+  "input_format": "First line: N and K. Second line: N space-separated integers.",
+  "output_format": "Print the rotated array, space-separated.",
+  "constraints": "1 <= N <= 10^5, 0 <= K <= 10^9",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "5 2\n1 2 3 4 5",
+    "o": "4 5 1 2 3",
+    "s": 1
+   },
+   {
+    "i": "3 4\n7 8 9",
+    "o": "9 7 8",
+    "s": 1
+   },
+   {
+    "i": "1 100\n5",
+    "o": "5",
+    "s": 0
+   },
+   {
+    "i": "4 0\n1 2 3 4",
+    "o": "1 2 3 4",
+    "s": 0
+   },
+   {
+    "i": "6 6\n1 2 3 4 5 6",
+    "o": "1 2 3 4 5 6",
+    "s": 0
+   },
+   {
+    "i": "7 23\n97 50 68 29 2 54 68",
+    "o": "54 68 97 50 68 29 2",
+    "s": 0
+   },
+   {
+    "i": "10 1000000000\n0 1 2 3 4 5 6 7 8 9",
+    "o": "0 1 2 3 4 5 6 7 8 9",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Remove duplicates",
+  "topic": "Arrays",
+  "difficulty": "Easy",
+  "statement": "Print the elements of an array after removing duplicates, keeping the FIRST occurrence of each value in its original order.",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "Print the remaining elements, space-separated.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "7\n4 5 4 2 5 1 2",
+    "o": "4 5 2 1",
+    "s": 1
+   },
+   {
+    "i": "3\n1 1 1",
+    "o": "1",
+    "s": 1
+   },
+   {
+    "i": "1\n9",
+    "o": "9",
+    "s": 0
+   },
+   {
+    "i": "10\n4 4 3 2 4 3 1 1 2 2",
+    "o": "4 3 2 1",
+    "s": 0
+   },
+   {
+    "i": "6\n3 2 1 1 2 3",
+    "o": "3 2 1",
+    "s": 0
+   },
+   {
+    "i": "12\n-3 2 4 1 2 -3 1 3 -2 0 -5 3",
+    "o": "-3 2 4 1 3 -2 0 -5",
+    "s": 0
+   },
+   {
+    "i": "5\n1 2 3 4 5",
+    "o": "1 2 3 4 5",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Character frequency",
+  "topic": "Hashing",
+  "difficulty": "Easy",
+  "statement": "Given a string of lowercase letters, print each distinct character and its count in alphabetical order, in the format char:count, separated by spaces.",
+  "input_format": "A single string S.",
+  "output_format": "e.g. a:2 b:1",
+  "constraints": "1 <= |S| <= 10^5",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "banana",
+    "o": "a:3 b:1 n:2",
+    "s": 1
+   },
+   {
+    "i": "zzz",
+    "o": "z:3",
+    "s": 1
+   },
+   {
+    "i": "a",
+    "o": "a:1",
+    "s": 0
+   },
+   {
+    "i": "abcabc",
+    "o": "a:2 b:2 c:2",
+    "s": 0
+   },
+   {
+    "i": "aaabdadeceadbccaaacbddaabedceb",
+    "o": "a:10 b:5 c:5 d:6 e:4",
+    "s": 0
+   },
+   {
+    "i": "mississippi",
+    "o": "i:4 m:1 p:2 s:4",
+    "s": 0
+   },
+   {
+    "i": "infosys",
+    "o": "f:1 i:1 n:1 o:1 s:2 y:1",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Anagram check",
+  "topic": "Strings",
+  "difficulty": "Easy",
+  "statement": "Two strings are anagrams if they contain the same characters with the same counts. Print YES if the two given lowercase strings are anagrams, else NO.",
+  "input_format": "Two strings on separate lines.",
+  "output_format": "YES or NO.",
+  "constraints": "1 <= |S| <= 10^5",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "listen\nsilent",
+    "o": "YES",
+    "s": 1
+   },
+   {
+    "i": "hello\nworld",
+    "o": "NO",
+    "s": 1
+   },
+   {
+    "i": "a\na",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "ab\nabc",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "aabb\nbbaa",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "abc\nabd",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "triangle\nintegral",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "rat\ntar",
+    "o": "YES",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Leap year",
+  "topic": "Math",
+  "difficulty": "Easy",
+  "statement": "Print YES if the given year is a leap year, otherwise NO. A year is a leap year if it is divisible by 400, or divisible by 4 but not by 100.",
+  "input_format": "A single integer Y.",
+  "output_format": "YES or NO.",
+  "constraints": "1 <= Y <= 10^5",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "2024",
+    "o": "YES",
+    "s": 1
+   },
+   {
+    "i": "1900",
+    "o": "NO",
+    "s": 1
+   },
+   {
+    "i": "2000",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "2023",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "2100",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "4",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "1",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "2400",
+    "o": "YES",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Decimal to binary",
+  "topic": "Bit Manipulation",
+  "difficulty": "Easy",
+  "statement": "Convert a non-negative decimal integer N to its binary representation (without leading zeros; 0 prints as 0).",
+  "input_format": "A single integer N.",
+  "output_format": "The binary representation of N.",
+  "constraints": "0 <= N <= 10^18",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "10",
+    "o": "1010",
+    "s": 1
+   },
+   {
+    "i": "0",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "1",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "2",
+    "o": "10",
+    "s": 0
+   },
+   {
+    "i": "255",
+    "o": "11111111",
+    "s": 0
+   },
+   {
+    "i": "1024",
+    "o": "10000000000",
+    "s": 0
+   },
+   {
+    "i": "99838550417853339",
+    "o": "101100010101100101010000111110100100010111100101110011011",
+    "s": 0
+   },
+   {
+    "i": "1000000000000000000",
+    "o": "110111100000101101101011001110100111011001000000000000000000",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Count words",
+  "topic": "Strings",
+  "difficulty": "Easy",
+  "statement": "Count the number of words in a sentence. Words are separated by one or more spaces; leading and trailing spaces may be present.",
+  "input_format": "A single line of text.",
+  "output_format": "Print the number of words.",
+  "constraints": "1 <= length <= 1000",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "Infosys is hiring engineers",
+    "o": "4",
+    "s": 1
+   },
+   {
+    "i": "   hello    world  ",
+    "o": "2",
+    "s": 1
+   },
+   {
+    "i": "one",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "a b c d e f",
+    "o": "6",
+    "s": 0
+   },
+   {
+    "i": "  spaced   out   words here ",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "x",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "Practice makes a coder perfect",
+    "o": "5",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Maximum and minimum",
+  "topic": "Arrays",
+  "difficulty": "Easy",
+  "statement": "Print the maximum and minimum elements of an array, separated by a space.",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "max min",
+  "constraints": "1 <= N <= 10^5, -10^9 <= A[i] <= 10^9",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "5\n3 9 -2 7 4",
+    "o": "9 -2",
+    "s": 1
+   },
+   {
+    "i": "1\n5",
+    "o": "5 5",
+    "s": 1
+   },
+   {
+    "i": "3\n-1 -1 -1",
+    "o": "-1 -1",
+    "s": 0
+   },
+   {
+    "i": "10\n-256043940 -491699192 -679169922 -47890545 1287261 835706937 966743511 -786208354 971718338 182724143",
+    "o": "971718338 -786208354",
+    "s": 0
+   },
+   {
+    "i": "6\n0 0 1 0 0 0",
+    "o": "1 0",
+    "s": 0
+   },
+   {
+    "i": "8\n7 3 2 1 8 7 2 8",
+    "o": "8 1",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Even and odd position sums",
+  "topic": "Arrays",
+  "difficulty": "Easy",
+  "statement": "Given an array (1-indexed), print the sum of elements at ODD positions and the sum of elements at EVEN positions, separated by a space.",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "oddPositionSum evenPositionSum",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "5\n1 2 3 4 5",
+    "o": "9 6",
+    "s": 1
+   },
+   {
+    "i": "1\n10",
+    "o": "10 0",
+    "s": 1
+   },
+   {
+    "i": "2\n-5 5",
+    "o": "-5 5",
+    "s": 0
+   },
+   {
+    "i": "9\n11 -17 8 10 2 -14 -17 6 -9",
+    "o": "-5 -15",
+    "s": 0
+   },
+   {
+    "i": "6\n55 82 9 33 92 70",
+    "o": "156 185",
+    "s": 0
+   },
+   {
+    "i": "4\n0 0 0 0",
+    "o": "0 0",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Toggle case",
+  "topic": "Strings",
+  "difficulty": "Easy",
+  "statement": "Convert every uppercase letter of a string to lowercase and every lowercase letter to uppercase. Other characters stay the same.",
+  "input_format": "A single line of text.",
+  "output_format": "The converted text.",
+  "constraints": "1 <= length <= 1000",
+  "time_limit": 2,
+  "points": 10,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "InfoSys 2026",
+    "o": "iNFOsYS 2026",
+    "s": 1
+   },
+   {
+    "i": "abc",
+    "o": "ABC",
+    "s": 1
+   },
+   {
+    "i": "ABC",
+    "o": "abc",
+    "s": 0
+   },
+   {
+    "i": "Hello World!",
+    "o": "hELLO wORLD!",
+    "s": 0
+   },
+   {
+    "i": "123",
+    "o": "123",
+    "s": 0
+   },
+   {
+    "i": "mIxEd CaSe",
+    "o": "MiXeD cAsE",
+    "s": 0
+   },
+   {
+    "i": "a",
+    "o": "A",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Maximum subarray sum",
+  "topic": "Dynamic Programming",
+  "difficulty": "Medium",
+  "statement": "Find the maximum sum of a contiguous (non-empty) subarray.",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "Print the maximum subarray sum.",
+  "constraints": "1 <= N <= 10^5, -10^4 <= A[i] <= 10^4",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "9\n-2 1 -3 4 -1 2 1 -5 4",
+    "o": "6",
+    "s": 1
+   },
+   {
+    "i": "3\n-3 -1 -2",
+    "o": "-1",
+    "s": 1
+   },
+   {
+    "i": "1\n-7",
+    "o": "-7",
+    "s": 0
+   },
+   {
+    "i": "5\n1 2 3 4 5",
+    "o": "15",
+    "s": 0
+   },
+   {
+    "i": "15\n6 -3 3 -7 1 -5 -10 -6 9 9 -1 -2 3 -7 -3",
+    "o": "18",
+    "s": 0
+   },
+   {
+    "i": "20\n-7 -81 5 -79 47 58 -33 -19 9 57 48 -21 -41 54 34 -54 35 7 -36 -92",
+    "o": "193",
+    "s": 0
+   },
+   {
+    "i": "6\n5 -9 6 -2 3 -1",
+    "o": "7",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Count pairs with given sum",
+  "topic": "Hashing",
+  "difficulty": "Medium",
+  "statement": "Count the number of pairs (i, j) with i < j such that A[i] + A[j] = K.",
+  "input_format": "First line: N and K. Second line: N integers.",
+  "output_format": "Print the number of pairs.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "5 6\n1 5 7 -1 5",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "4 2\n1 1 1 1",
+    "o": "6",
+    "s": 1
+   },
+   {
+    "i": "1 5\n5",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "10 10\n9 5 9 8 5 7 5 4 8 3",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "6 0\n0 0 0 1 -1 2",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "12 7\n2 10 5 1 1 1 -2 10 6 0 -3 0",
+    "o": "6",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Longest substring without repeating characters",
+  "topic": "Strings",
+  "difficulty": "Medium",
+  "statement": "Find the length of the longest substring of S that contains no repeated characters.",
+  "input_format": "A single string S.",
+  "output_format": "Print the length.",
+  "constraints": "1 <= |S| <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "abcabcbb",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "bbbbb",
+    "o": "1",
+    "s": 1
+   },
+   {
+    "i": "a",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "pwwkew",
+    "o": "3",
+    "s": 0
+   },
+   {
+    "i": "abcdef",
+    "o": "6",
+    "s": 0
+   },
+   {
+    "i": "ccacddddacddcdcacdccdacdd",
+    "o": "3",
+    "s": 0
+   },
+   {
+    "i": "dvdf",
+    "o": "3",
+    "s": 0
+   },
+   {
+    "i": "abba",
+    "o": "2",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Balanced brackets",
+  "topic": "Stacks & Queues",
+  "difficulty": "Medium",
+  "statement": "Given a string containing only the characters ( ) [ ] { }, print YES if the brackets are balanced, otherwise NO.",
+  "input_format": "A single string S.",
+  "output_format": "YES or NO.",
+  "constraints": "1 <= |S| <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "{[()]}",
+    "o": "YES",
+    "s": 1
+   },
+   {
+    "i": "([)]",
+    "o": "NO",
+    "s": 1
+   },
+   {
+    "i": "(",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": ")(",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "()[]{}",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "((((()))))",
+    "o": "YES",
+    "s": 0
+   },
+   {
+    "i": "{[}]",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "[(])",
+    "o": "NO",
+    "s": 0
+   },
+   {
+    "i": "{{[[(())]]}}",
+    "o": "YES",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Spiral order of a matrix",
+  "topic": "Matrix",
+  "difficulty": "Medium",
+  "statement": "Print the elements of an R x C matrix in clockwise spiral order, starting from the top-left corner.",
+  "input_format": "First line: R and C. Next R lines: C integers each.",
+  "output_format": "Print the spiral order, space-separated.",
+  "constraints": "1 <= R, C <= 100",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "3 3\n1 2 3\n4 5 6\n7 8 9",
+    "o": "1 2 3 6 9 8 7 4 5",
+    "s": 1
+   },
+   {
+    "i": "2 4\n1 2 3 4\n5 6 7 8",
+    "o": "1 2 3 4 8 7 6 5",
+    "s": 1
+   },
+   {
+    "i": "1 1\n5",
+    "o": "5",
+    "s": 0
+   },
+   {
+    "i": "1 4\n1 2 3 4",
+    "o": "1 2 3 4",
+    "s": 0
+   },
+   {
+    "i": "4 1\n1\n2\n3\n4",
+    "o": "1 2 3 4",
+    "s": 0
+   },
+   {
+    "i": "4 5\n6 78 3 91 38\n70 70 7 15 99\n43 56 34 50 39\n91 33 1 27 28",
+    "o": "6 78 3 91 38 99 39 28 27 1 33 91 43 70 70 7 15 50 34 56",
+    "s": 0
+   },
+   {
+    "i": "5 3\n1 2 4\n3 1 6\n9 8 2\n9 9 1\n5 3 2",
+    "o": "1 2 4 6 2 1 2 3 5 9 9 3 1 8 9",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Leaders in an array",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "statement": "An element is a leader if it is strictly greater than every element to its right. The last element is always a leader. Print all leaders in the order they appear.",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "Print the leaders, space-separated.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "6\n16 17 4 3 5 2",
+    "o": "17 5 2",
+    "s": 1
+   },
+   {
+    "i": "3\n1 2 3",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "1\n4",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "4\n5 5 5 5",
+    "o": "5",
+    "s": 0
+   },
+   {
+    "i": "10\n27 15 8 45 5 7 5 38 48 47",
+    "o": "48 47",
+    "s": 0
+   },
+   {
+    "i": "8\n9 8 7 6 5 4 3 2",
+    "o": "9 8 7 6 5 4 3 2",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Majority element",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "statement": "Print the element that appears MORE than N/2 times in the array. If no such element exists, print -1.",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "The majority element or -1.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "7\n3 3 4 2 3 3 3",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "4\n1 2 1 2",
+    "o": "-1",
+    "s": 1
+   },
+   {
+    "i": "1\n8",
+    "o": "8",
+    "s": 0
+   },
+   {
+    "i": "5\n2 2 1 1 2",
+    "o": "2",
+    "s": 0
+   },
+   {
+    "i": "6\n1 1 1 2 2 2",
+    "o": "-1",
+    "s": 0
+   },
+   {
+    "i": "9\n5 5 5 5 5 1 2 3 4",
+    "o": "5",
+    "s": 0
+   },
+   {
+    "i": "10\n2 1 1 2 3 3 1 2 2 2",
+    "o": "-1",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Sort 0s, 1s and 2s",
+  "topic": "Sorting",
+  "difficulty": "Medium",
+  "statement": "Sort an array containing only 0s, 1s and 2s in a single pass if you can (Dutch National Flag problem), and print it.",
+  "input_format": "First line: N. Second line: N integers (each 0, 1 or 2).",
+  "output_format": "The sorted array, space-separated.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "6\n0 2 1 2 0 1",
+    "o": "0 0 1 1 2 2",
+    "s": 1
+   },
+   {
+    "i": "1\n2",
+    "o": "2",
+    "s": 1
+   },
+   {
+    "i": "3\n2 1 0",
+    "o": "0 1 2",
+    "s": 0
+   },
+   {
+    "i": "15\n2 2 1 0 0 1 1 0 1 2 2 0 2 1 2",
+    "o": "0 0 0 0 1 1 1 1 1 2 2 2 2 2 2",
+    "s": 0
+   },
+   {
+    "i": "5\n1 1 1 1 1",
+    "o": "1 1 1 1 1",
+    "s": 0
+   },
+   {
+    "i": "20\n0 0 1 2 1 1 1 2 2 0 0 1 0 0 1 0 1 2 1 2",
+    "o": "0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 2 2 2 2 2",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Next greater element",
+  "topic": "Stacks & Queues",
+  "difficulty": "Medium",
+  "statement": "For each element, print the first element to its RIGHT that is greater than it. Print -1 if there is none.",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "N values, space-separated.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "4\n4 5 2 25",
+    "o": "5 25 25 -1",
+    "s": 1
+   },
+   {
+    "i": "3\n3 2 1",
+    "o": "-1 -1 -1",
+    "s": 1
+   },
+   {
+    "i": "1\n7",
+    "o": "-1",
+    "s": 0
+   },
+   {
+    "i": "5\n1 2 3 4 5",
+    "o": "2 3 4 5 -1",
+    "s": 0
+   },
+   {
+    "i": "10\n20 5 7 11 6 10 1 4 7 15",
+    "o": "-1 7 11 15 10 15 4 7 15 -1",
+    "s": 0
+   },
+   {
+    "i": "6\n6 8 0 1 3 9",
+    "o": "8 9 1 3 9 -1",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "First occurrence (binary search)",
+  "topic": "Searching",
+  "difficulty": "Medium",
+  "statement": "Given a SORTED array and a value X, print the 0-based index of the first occurrence of X, or -1 if X is not present. Try to use binary search.",
+  "input_format": "First line: N and X. Second line: N sorted integers.",
+  "output_format": "The index or -1.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "7 5\n1 3 5 5 5 8 9",
+    "o": "2",
+    "s": 1
+   },
+   {
+    "i": "3 4\n1 2 3",
+    "o": "-1",
+    "s": 1
+   },
+   {
+    "i": "1 1\n1",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "5 2\n2 2 2 2 2",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "6 9\n1 2 3 4 5 9",
+    "o": "5",
+    "s": 0
+   },
+   {
+    "i": "12 4\n1 2 2 2 4 4 5 6 6 6 7 7",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "4 0\n1 2 3 4",
+    "o": "-1",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Merge two sorted arrays",
+  "topic": "Arrays",
+  "difficulty": "Medium",
+  "statement": "Merge two sorted arrays into one sorted array.",
+  "input_format": "Line 1: N. Line 2: N sorted integers. Line 3: M. Line 4: M sorted integers.",
+  "output_format": "The merged array, space-separated.",
+  "constraints": "1 <= N, M <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "3\n1 4 7\n4\n2 3 6 8",
+    "o": "1 2 3 4 6 7 8",
+    "s": 1
+   },
+   {
+    "i": "1\n5\n1\n5",
+    "o": "5 5",
+    "s": 1
+   },
+   {
+    "i": "1\n-4\n6\n-15 -13 -1 14 14 15",
+    "o": "-15 -13 -4 -1 14 14 15",
+    "s": 0
+   },
+   {
+    "i": "5\n-16 -6 2 9 15\n5\n-12 -11 -10 -8 15",
+    "o": "-16 -12 -11 -10 -8 -6 2 9 15 15",
+    "s": 0
+   },
+   {
+    "i": "8\n-13 -8 -4 -4 3 4 10 17\n2\n-9 -8",
+    "o": "-13 -9 -8 -8 -4 -4 3 4 10 17",
+    "s": 0
+   },
+   {
+    "i": "10\n-17 -16 -12 -2 3 10 14 18 19 20\n10\n-18 -11 -6 -3 -3 -1 2 10 15 20",
+    "o": "-18 -17 -16 -12 -11 -6 -3 -3 -2 -1 2 3 10 10 14 15 18 19 20 20",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "String compression",
+  "topic": "Strings",
+  "difficulty": "Medium",
+  "statement": "Compress a string by replacing each run of identical consecutive characters with the character followed by the run length. Example: aaabbc becomes a3b2c1.",
+  "input_format": "A single string S.",
+  "output_format": "The compressed string.",
+  "constraints": "1 <= |S| <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "aaabbc",
+    "o": "a3b2c1",
+    "s": 1
+   },
+   {
+    "i": "abc",
+    "o": "a1b1c1",
+    "s": 1
+   },
+   {
+    "i": "a",
+    "o": "a1",
+    "s": 0
+   },
+   {
+    "i": "zzzzzzzzzz",
+    "o": "z10",
+    "s": 0
+   },
+   {
+    "i": "aabbaa",
+    "o": "a2b2a2",
+    "s": 0
+   },
+   {
+    "i": "bbbbaabbbbbaaaabbbbba",
+    "o": "b4a2b5a4b5a1",
+    "s": 0
+   },
+   {
+    "i": "abcdd",
+    "o": "a1b1c1d2",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Count primes up to N",
+  "topic": "Math",
+  "difficulty": "Medium",
+  "statement": "Count how many prime numbers are less than or equal to N. (Hint: Sieve of Eratosthenes.)",
+  "input_format": "A single integer N.",
+  "output_format": "Print the count.",
+  "constraints": "1 <= N <= 10^6",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "10",
+    "o": "4",
+    "s": 1
+   },
+   {
+    "i": "1",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "2",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "100",
+    "o": "25",
+    "s": 0
+   },
+   {
+    "i": "1000",
+    "o": "168",
+    "s": 0
+   },
+   {
+    "i": "100000",
+    "o": "9592",
+    "s": 0
+   },
+   {
+    "i": "1000000",
+    "o": "78498",
+    "s": 0
+   },
+   {
+    "i": "2884",
+    "o": "417",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Pascal's triangle row",
+  "topic": "Math",
+  "difficulty": "Medium",
+  "statement": "Print the N-th row of Pascal's triangle (row 0 is 1).",
+  "input_format": "A single integer N.",
+  "output_format": "The N+1 values of the row, space-separated.",
+  "constraints": "0 <= N <= 30",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "4",
+    "o": "1 4 6 4 1",
+    "s": 1
+   },
+   {
+    "i": "0",
+    "o": "1",
+    "s": 1
+   },
+   {
+    "i": "1",
+    "o": "1 1",
+    "s": 0
+   },
+   {
+    "i": "2",
+    "o": "1 2 1",
+    "s": 0
+   },
+   {
+    "i": "10",
+    "o": "1 10 45 120 210 252 210 120 45 10 1",
+    "s": 0
+   },
+   {
+    "i": "20",
+    "o": "1 20 190 1140 4845 15504 38760 77520 125970 167960 184756 167960 125970 77520 38760 15504 4845 1140 190 20 1",
+    "s": 0
+   },
+   {
+    "i": "30",
+    "o": "1 30 435 4060 27405 142506 593775 2035800 5852925 14307150 30045015 54627300 86493225 119759850 145422675 155117520 145422675 119759850 86493225 54627300 30045015 14307150 5852925 2035800 593775 142506 27405 4060 435 30 1",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Best time to buy and sell stock",
+  "topic": "Greedy",
+  "difficulty": "Medium",
+  "statement": "Given the stock price on N days, find the maximum profit from ONE buy followed by ONE later sell. Print 0 if no profit is possible.",
+  "input_format": "First line: N. Second line: N prices.",
+  "output_format": "Print the maximum profit.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "6\n7 1 5 3 6 4",
+    "o": "5",
+    "s": 1
+   },
+   {
+    "i": "5\n7 6 4 3 1",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "1\n5",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "2\n1 2",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "12\n97 56 12 26 84 26 70 2 4 41 26 4",
+    "o": "72",
+    "s": 0
+   },
+   {
+    "i": "8\n3 3 5 0 0 3 1 4",
+    "o": "4",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Matrix multiplication",
+  "topic": "Matrix",
+  "difficulty": "Medium",
+  "statement": "Multiply an R1 x C1 matrix A by a C1 x C2 matrix B and print the R1 x C2 result.",
+  "input_format": "Line 1: R1 C1. Next R1 lines: matrix A. Next line: C1 C2. Next C1 lines: matrix B.",
+  "output_format": "R1 lines, each with C2 space-separated values.",
+  "constraints": "1 <= sizes <= 50",
+  "time_limit": 2,
+  "points": 20,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "2 2\n1 2\n3 4\n2 2\n5 6\n7 8",
+    "o": "19 22\n43 50",
+    "s": 1
+   },
+   {
+    "i": "1 3\n1 2 3\n3 1\n4\n5\n6",
+    "o": "32",
+    "s": 1
+   },
+   {
+    "i": "1 1\n5\n1 1\n8",
+    "o": "40",
+    "s": 0
+   },
+   {
+    "i": "2 3\n0 -4 -1\n2 3 8\n3 2\n1 5\n0 3\n6 4",
+    "o": "-6 -16\n50 51",
+    "s": 0
+   },
+   {
+    "i": "3 3\n-2 -5 0\n8 5 4\n6 2 9\n3 3\n5 2 6\n1 -5 5\n5 0 8",
+    "o": "-15 21 -37\n65 -9 105\n77 2 118",
+    "s": 0
+   },
+   {
+    "i": "4 2\n0 -2\n3 -1\n3 5\n3 0\n2 5\n7 1 3 8 7\n-4 5 5 9 7",
+    "o": "8 -10 -10 -18 -14\n25 -2 4 15 14\n1 28 34 69 56\n21 3 9 24 21",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Longest common subsequence",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "statement": "Find the length of the longest common subsequence of two strings.",
+  "input_format": "Two strings on separate lines.",
+  "output_format": "Print the LCS length.",
+  "constraints": "1 <= |A|, |B| <= 1000",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "ABCBDAB\nBDCABA",
+    "o": "4",
+    "s": 1
+   },
+   {
+    "i": "abc\ndef",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "a\na",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "AGGTAB\nGXTXAYB",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "ATTAATCTTAGAGACTCCGCTAAATGCTCCGCGTGTTTCA\nTTGCTGGCGACGCATCCCGTTTAGGAAGTGATTGT",
+    "o": "22",
+    "s": 0
+   },
+   {
+    "i": "abcdef\nabcdef",
+    "o": "6",
+    "s": 0
+   },
+   {
+    "i": "aabaaaabbabbababbbbaabbbaababbaaaaaabaaabaaabaaabaaabbaaabbbabbaabbabaaaaaaaaabaaaababababbabbaaaaabbaaabbabbaaaaaabaabababaaabbabbbbbbabbababbbabbabaabababbabbaaaaaabaaababaabababaababababaaaaababbba\nbabbaaabaaaabbabaaaaabbbabaabbbbbaaabaaabababaaabaababbbabaabbaabaaaaaabaaabaabaababaabaaaabaabaaaaaababbbbababbabbbbababbbaabbbbbbabbaaababbabbbbababbbaaababbbaabbbbbbaabaabbaabba",
+    "o": "151",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "0/1 Knapsack",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "statement": "There are N items, each with a weight and a value, and a bag of capacity W. Each item can be taken at most once. Find the maximum total value.",
+  "input_format": "Line 1: N and W. Line 2: N weights. Line 3: N values.",
+  "output_format": "Print the maximum value.",
+  "constraints": "1 <= N <= 100, 1 <= W <= 10^4",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "3 50\n10 20 30\n60 100 120",
+    "o": "220",
+    "s": 1
+   },
+   {
+    "i": "1 5\n6\n10",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "4 10\n16 11 13 17\n76 49 46 11",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "8 40\n14 24 10 18 2 16 18 17\n23 6 85 32 74 56 22 24",
+    "o": "215",
+    "s": 0
+   },
+   {
+    "i": "15 60\n2 19 21 18 29 15 14 19 11 8 24 30 23 20 16\n12 15 1 4 100 73 67 77 64 53 86 3 4 23 97",
+    "o": "313",
+    "s": 0
+   },
+   {
+    "i": "30 100\n17 26 5 6 28 1 28 16 1 3 21 30 26 14 20 5 20 17 9 10 6 16 17 5 2 23 13 24 26 5\n36 35 28 9 60 100 57 35 55 50 35 27 22 81 27 15 56 90 61 57 58 77 21 11 37 12 90 48 28 98",
+    "o": "854",
+    "s": 0
+   },
+   {
+    "i": "2 1\n10 10\n57 83",
+    "o": "0",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Minimum coins",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "statement": "Given coin denominations (unlimited supply of each) and an amount A, print the minimum number of coins needed to make A, or -1 if it cannot be made.",
+  "input_format": "Line 1: N (number of coin types) and A. Line 2: N denominations.",
+  "output_format": "Minimum number of coins or -1.",
+  "constraints": "1 <= N <= 100, 0 <= A <= 10^4",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "3 11\n1 2 5",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "1 3\n2",
+    "o": "-1",
+    "s": 1
+   },
+   {
+    "i": "2 0\n3 7",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "3 6\n1 3 4",
+    "o": "2",
+    "s": 0
+   },
+   {
+    "i": "3 63\n1 5 10",
+    "o": "9",
+    "s": 0
+   },
+   {
+    "i": "4 454\n21 23 14 16",
+    "o": "20",
+    "s": 0
+   },
+   {
+    "i": "2 7\n2 4",
+    "o": "-1",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Number of islands",
+  "topic": "Graphs",
+  "difficulty": "Hard",
+  "statement": "A grid contains 1 (land) and 0 (water). An island is a group of land cells connected horizontally or vertically. Count the islands.",
+  "input_format": "Line 1: R and C. Next R lines: a string of C characters (0 or 1).",
+  "output_format": "Print the number of islands.",
+  "constraints": "1 <= R, C <= 200",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "4 5\n11000\n11000\n00100\n00011",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "1 1\n0",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "1 1\n1",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "3 3\n101\n010\n101",
+    "o": "5",
+    "s": 0
+   },
+   {
+    "i": "8 10\n0100000000\n1110010000\n0110100100\n0110111101\n0110110101\n1100011110\n1111001110\n1000000110",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "20 20\n01011001101011100000\n01101000000000011011\n10001000110110101111\n10011000000010010110\n10001000000011001011\n01000100100010000101\n00010000000001100010\n11110101000010001000\n00000111101101001100\n10001100011000000110\n01001010000100010100\n00000010100101001010\n11010001101011101001\n01100000001000110111\n11111000111010000000\n10000010010000001000\n01000000010000101000\n10000110101110000000\n01000000100110000010\n00000000000010000010",
+    "o": "48",
+    "s": 0
+   },
+   {
+    "i": "2 4\n1111\n1111",
+    "o": "1",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Shortest path in a grid",
+  "topic": "Graphs",
+  "difficulty": "Hard",
+  "statement": "A grid has open cells (.) and walls (#). Moving up, down, left or right costs 1 step. Print the minimum number of steps from the top-left cell to the bottom-right cell, or -1 if unreachable. Both corners are always open.",
+  "input_format": "Line 1: R and C. Next R lines: strings of . and #.",
+  "output_format": "Minimum steps or -1.",
+  "constraints": "1 <= R, C <= 200",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "3 3\n...\n.#.\n...",
+    "o": "4",
+    "s": 1
+   },
+   {
+    "i": "2 2\n.#\n#.",
+    "o": "-1",
+    "s": 1
+   },
+   {
+    "i": "1 1\n.",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "1 5\n.....",
+    "o": "4",
+    "s": 0
+   },
+   {
+    "i": "6 8\n.......#\n#.......\n........\n#....##.\n#.......\n#...#.#.",
+    "o": "12",
+    "s": 0
+   },
+   {
+    "i": "15 15\n......#....#..#\n....#..........\n......###......\n.#.###...#....#\n...#........#..\n......##..#.#.#\n#.......#......\n..#...#....#...\n....##.........\n.#.#.#.........\n......#........\n...............\n......#.##.##.#\n..##....#......\n.....#......#..",
+    "o": "28",
+    "s": 0
+   },
+   {
+    "i": "3 4\n..#.\n#.#.\n#...",
+    "o": "5",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Longest increasing subsequence",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "statement": "Find the length of the longest STRICTLY increasing subsequence of an array.",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "Print the LIS length.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "8\n10 9 2 5 3 7 101 18",
+    "o": "4",
+    "s": 1
+   },
+   {
+    "i": "4\n7 7 7 7",
+    "o": "1",
+    "s": 1
+   },
+   {
+    "i": "1\n5",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "6\n1 2 3 4 5 6",
+    "o": "6",
+    "s": 0
+   },
+   {
+    "i": "6\n6 5 4 3 2 1",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "20\n33 16 32 28 33 38 43 50 8 30 48 30 46 28 46 4 13 19 9 13",
+    "o": "6",
+    "s": 0
+   },
+   {
+    "i": "200\n399 322 723 591 429 982 720 388 45 185 447 689 562 254 960 450 343 274 764 471 285 104 338 289 505 488 682 193 224 649 193 470 290 782 684 776 239 433 978 686 399 703 848 194 15 985 836 801 313 264 404 98 573 951 95 124 850 519 839 847 241 217 101 488 549 189 925 54 327 319 8 684 762 925 656 318 590 115 382 223 185 106 426 684 517 493 22 479 515 725 775 295 269 712 974 679 206 836 662 757 87 466 237 430 775 492 360 92 819 192 908 783 972 509 702 163 383 359 645 331 744 696 440 334 115 451 318 771 511 132 746 426 857 42 54 968 88 143 61 673 839 180 399 399 971 191 454 612 474 214 429 458 673 438 402 923 438 626 493 75 971 387 608 673 496 783 202 73 440 279 560 582 809 102 581 525 690 286 951 32 634 862 612 216 830 764 957 795 483 580 708 968 939 846 480 297 626 385 905 165",
+    "o": "25",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Edit distance",
+  "topic": "Dynamic Programming",
+  "difficulty": "Hard",
+  "statement": "Find the minimum number of operations (insert a character, delete a character, or replace a character) needed to convert string A into string B.",
+  "input_format": "Two strings on separate lines.",
+  "output_format": "Print the edit distance.",
+  "constraints": "1 <= |A|, |B| <= 1000",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "horse\nros",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "intention\nexecution",
+    "o": "5",
+    "s": 1
+   },
+   {
+    "i": "a\na",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "abc\nyabd",
+    "o": "2",
+    "s": 0
+   },
+   {
+    "i": "kitten\nsitting",
+    "o": "3",
+    "s": 0
+   },
+   {
+    "i": "abbcccaabbacbcccabcabcbbabacbb\nbaabaacbabbacbbabaccabbac",
+    "o": "14",
+    "s": 0
+   },
+   {
+    "i": "sunday\nsaturday",
+    "o": "3",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Minimum jumps to reach the end",
+  "topic": "Greedy",
+  "difficulty": "Hard",
+  "statement": "Each element A[i] is the maximum jump length from position i. Starting at index 0, print the minimum number of jumps to reach the last index, or -1 if it cannot be reached.",
+  "input_format": "First line: N. Second line: N non-negative integers.",
+  "output_format": "Minimum jumps or -1.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "5\n2 3 1 1 4",
+    "o": "2",
+    "s": 1
+   },
+   {
+    "i": "5\n3 2 1 0 4",
+    "o": "-1",
+    "s": 1
+   },
+   {
+    "i": "1\n0",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "2\n1 0",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "6\n1 1 1 1 1 1",
+    "o": "5",
+    "s": 0
+   },
+   {
+    "i": "15\n3 3 0 1 3 2 0 2 4 4 3 4 0 3 1",
+    "o": "6",
+    "s": 0
+   },
+   {
+    "i": "12\n3 1 2 3 1 2 3 1 1 3 2 3",
+    "o": "4",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Trapping rain water",
+  "topic": "Arrays",
+  "difficulty": "Hard",
+  "statement": "Given N non-negative integers representing bar heights of width 1, compute how much water can be trapped after raining.",
+  "input_format": "First line: N. Second line: N heights.",
+  "output_format": "Print the trapped water units.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+    "o": "6",
+    "s": 1
+   },
+   {
+    "i": "3\n3 0 2",
+    "o": "2",
+    "s": 1
+   },
+   {
+    "i": "1\n5",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "4\n1 2 3 4",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "5\n5 0 0 0 5",
+    "o": "15",
+    "s": 0
+   },
+   {
+    "i": "20\n0 7 8 8 7 4 5 4 9 2 8 4 5 2 2 2 5 0 4 3",
+    "o": "32",
+    "s": 0
+   },
+   {
+    "i": "10\n4 2 0 3 2 5 1 0 2 3",
+    "o": "15",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Longest palindromic substring",
+  "topic": "Strings",
+  "difficulty": "Hard",
+  "statement": "Find the length of the longest palindromic substring of S.",
+  "input_format": "A single string S.",
+  "output_format": "Print the length.",
+  "constraints": "1 <= |S| <= 1000",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "babad",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "cbbd",
+    "o": "2",
+    "s": 1
+   },
+   {
+    "i": "a",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "forgeeksskeegfor",
+    "o": "10",
+    "s": 0
+   },
+   {
+    "i": "abcde",
+    "o": "1",
+    "s": 0
+   },
+   {
+    "i": "babbababaabaababbabaaabaaababbbbaaabaabbbbbbaaaaaaaaaaaabbbb",
+    "o": "20",
+    "s": 0
+   },
+   {
+    "i": "aaaa",
+    "o": "4",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Activity selection",
+  "topic": "Greedy",
+  "difficulty": "Hard",
+  "statement": "Given N activities with start and finish times, find the maximum number of non-overlapping activities one person can do. An activity can start exactly when the previous one finishes.",
+  "input_format": "First line: N. Next N lines: start and finish time.",
+  "output_format": "Print the maximum number of activities.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "6\n1 2\n3 4\n0 6\n5 7\n8 9\n5 9",
+    "o": "4",
+    "s": 1
+   },
+   {
+    "i": "1\n2 3",
+    "o": "1",
+    "s": 1
+   },
+   {
+    "i": "3\n1 3\n2 4\n3 5",
+    "o": "2",
+    "s": 0
+   },
+   {
+    "i": "10\n15 16\n4 6\n15 19\n5 10\n15 21\n5 6\n8 11\n7 9\n2 6\n3 8",
+    "o": "3",
+    "s": 0
+   },
+   {
+    "i": "25\n35 37\n16 21\n12 16\n28 35\n1 2\n5 8\n5 8\n40 41\n44 51\n24 31\n7 10\n0 6\n21 31\n40 44\n45 48\n35 38\n21 22\n31 32\n5 10\n26 32\n28 35\n4 7\n27 33\n44 47\n16 26",
+    "o": "11",
+    "s": 0
+   },
+   {
+    "i": "4\n1 10\n2 3\n3 4\n4 5",
+    "o": "3",
+    "s": 0
+   }
+  ]
+ },
+ {
+  "title": "Count inversions",
+  "topic": "Sorting",
+  "difficulty": "Hard",
+  "statement": "Count the pairs (i, j) with i < j and A[i] > A[j]. (Hint: modified merge sort gives O(N log N).)",
+  "input_format": "First line: N. Second line: N integers.",
+  "output_format": "Print the number of inversions.",
+  "constraints": "1 <= N <= 10^5",
+  "time_limit": 2,
+  "points": 30,
+  "practice": 1,
+  "tests": [
+   {
+    "i": "5\n2 4 1 3 5",
+    "o": "3",
+    "s": 1
+   },
+   {
+    "i": "3\n1 2 3",
+    "o": "0",
+    "s": 1
+   },
+   {
+    "i": "1\n9",
+    "o": "0",
+    "s": 0
+   },
+   {
+    "i": "5\n5 4 3 2 1",
+    "o": "10",
+    "s": 0
+   },
+   {
+    "i": "20\n3 7 22 21 18 4 4 9 23 23 13 22 29 28 25 6 2 7 6 26",
+    "o": "78",
+    "s": 0
+   },
+   {
+    "i": "300\n963337 353905 804953 674900 531368 789310 566253 256080 676246 143213 498034 102607 393222 829196 781802 865499 197265 213613 896656 607155 145606 563087 344492 114075 39121 49416 177847 596646 308486 783259 639290 194385 298045 315804 167760 128333 919100 291341 258905 126609 829903 240480 332706 985889 495492 765255 494964 160382 108851 14778 988807 827990 576081 997292 858655 255661 938937 749945 825176 348516 472320 777259 790438 590534 793856 603409 620444 957745 904521 416893 127536 641161 889136 734929 339992 203128 55305 627521 900543 356308 378958 150340 123888 919270 686115 106759 808169 86358 816634 118207 430657 534490 509967 726681 146861 578461 664557 343020 276259 36812 112123 740208 336195 937457 429300 483454 192348 110953 916043 443788 900463 115809 76795 892797 193802 711145 105722 819503 761112 121068 934508 965503 919673 413201 577136 278431 297530 367388 365172 579378 656039 983456 729370 922774 267672 664484 71594 654049 346402 512224 56399 546655 814320 198316 287720 863060 30399 648217 561619 230326 783738 958612 620515 912703 316537 231096 668675 618606 323401 980380 653617 67291 893983 663093 951124 107097 620299 3517 512852 25803 70668 860281 275741 502050 572195 274724 616498 837661 607063 687181 133659 35614 990720 909916 306762 889618 32247 803733 988343 297780 756625 753135 619431 65782 549169 24021 360965 708553 924212 244068 354701 928086 784001 33610 67972 593841 108997 878256 613605 822306 407681 330764 150663 61582 43979 259197 673377 308819 419158 552899 287300 162318 2329 959146 211577 326233 34230 786456 482507 400469 299679 104197 381472 133008 313695 608243 496984 876037 476098 24399 351626 241837 242280 401873 345500 396407 152962 712987 797065 742720 64402 62677 117353 100595 20560 580115 897519 463723 339202 236494 45396 522890 988764 12520 793175 723230 825001 12680 752083 676661 119096 361268 722963 226071 521273 634249 906879 929177 102524 13696 100980 474413 139372 941938 502414 129876 787795 491007 176851 137985 317288 770671 334249 869011 610480 849214 603467 297221 591222 915782",
+    "o": "23559",
+    "s": 0
+   }
+  ]
+ }
+]
