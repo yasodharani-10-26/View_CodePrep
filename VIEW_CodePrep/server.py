@@ -1413,8 +1413,11 @@ class Handler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
 
     def log_message(self, fmt, *args):
-        if "/api/" in (args[0] if args else "") and "heartbeat" not in (args[0] if args else ""):
-            print(f"{self.address_string()} {fmt % args}")
+        # BaseHTTPRequestHandler may pass HTTPStatus objects in args when
+        # logging errors. Format first so the message is always a string.
+        message = fmt % args if args else fmt
+        if "/api/" in message and "heartbeat" not in message:
+            print(f"{self.address_string()} {message}")
 
     def _send_file(self, fp, name):
         size = os.path.getsize(fp)
